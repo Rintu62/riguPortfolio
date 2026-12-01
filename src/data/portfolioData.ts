@@ -23,7 +23,7 @@ export const portfolioData = {
   avatarAnimeImage: "/images/anime.jpg", // <-- ya "/image.png" ya koi bhi anime image path
 
   // 2nd IMAGE (Circle - Aapki real photo jo 'psst, click me!' click karne par reveal hogi):
-  avatarRealImage: "/images/rintu.png",   // <-- ya "/public.png" ya aapki photo
+  avatarRealImage: "/images/rintu.png",   // ya "/public.png" ya aapki photo
 
   // 3rd IMAGE / VIDEO / GIF BANNER (Rectangle - Upar ka background banner):
   // Option 1: "/images/background.mp4" (Smooth fast offline video looping)
